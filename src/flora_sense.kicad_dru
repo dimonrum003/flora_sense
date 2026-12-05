@@ -1,0 +1,5 @@
+(version 1)
+# The supplied HRO land pattern has a 0.200 mm gap at its locating holes.
+(rule "HRO USB-C internal NPTH to land"
+    (condition "A.memberOfFootprint('J1') && B.memberOfFootprint('J1')")
+    (constraint hole_clearance (min 0.20mm)))
