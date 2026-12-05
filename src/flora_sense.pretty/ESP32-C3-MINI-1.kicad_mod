@@ -11,7 +11,7 @@
       (effects (font (size 1 1) (thickness 0.15)))
     (tstamp 52790a6a-7ba1-4e85-ad9f-2aaea68a8829)
   )
-  (fp_text user "Antenna Area" (at 0 -5.85) (layer "F.SilkS")
+  (fp_text user "Antenna Area" (at 0 -5.85) (layer "F.Fab")
       (effects (font (size 1 1) (thickness 0.15)))
     (tstamp ae73af52-79bb-47a7-bfdc-07819dcc464c)
   )
@@ -23,22 +23,17 @@
     (stroke (width 0.12) (type solid)) (layer "F.SilkS") (tstamp 341059b3-16ac-4fe8-bbe2-921988ba1654))
   (fp_line (start -6.8 8.5) (end -6 8.5)
     (stroke (width 0.12) (type solid)) (layer "F.SilkS") (tstamp ead511cf-663a-4357-938d-081298c43105))
-  (fp_line (start -6.6 -8.3) (end 6.6 -8.3)
-    (stroke (width 0.12) (type solid)) (layer "F.SilkS") (tstamp 4eb9dc01-84e4-470a-bddd-336f2206d841))
-  (fp_line (start -6.6 -2.9) (end 6.6 -2.9)
-    (stroke (width 0.12) (type solid)) (layer "F.SilkS") (tstamp d32cc096-740c-442c-84ac-39c08c94919c))
-  (fp_line (start -6.6 8.3) (end -6.6 -8.3)
+  
+  
+  (fp_line (start -6.6 8.3) (end -6.6 -2.65)
     (stroke (width 0.12) (type solid)) (layer "F.SilkS") (tstamp ac3e7469-dad1-4aeb-afc7-66de12c1386f))
-  (fp_line (start -5.925 -8.5) (end -6.775 -8.5)
-    (stroke (width 0.12) (type solid)) (layer "F.SilkS") (tstamp 01eb9bdd-a337-4673-a2b0-d209aebe8932))
-  (fp_line (start 6.05 -8.5) (end 6.8 -8.5)
-    (stroke (width 0.12) (type solid)) (layer "F.SilkS") (tstamp e79c0d1b-dd57-46f8-829a-f7a4352235f8))
-  (fp_line (start 6.6 -8.3) (end 6.6 8.3)
+  
+  
+  (fp_line (start 6.6 -2.65) (end 6.6 8.3)
     (stroke (width 0.12) (type solid)) (layer "F.SilkS") (tstamp c8dca1a6-f09a-4305-804d-2295b5448f55))
   (fp_line (start 6.6 8.3) (end -6.6 8.3)
     (stroke (width 0.12) (type solid)) (layer "F.SilkS") (tstamp fa75329b-3cd9-4e19-b5e0-98e35d8ab95d))
-  (fp_line (start 6.8 -8.5) (end 6.8 -7.9)
-    (stroke (width 0.12) (type solid)) (layer "F.SilkS") (tstamp 66154fb2-7455-4e42-b0a7-e0fdebb40a4a))
+  
   (fp_line (start 6.8 7.7) (end 6.8 8.5)
     (stroke (width 0.12) (type solid)) (layer "F.SilkS") (tstamp 34577da5-8540-4885-bbc3-ada672c1ed01))
   (fp_line (start 6.8 8.5) (end 6 8.5)
