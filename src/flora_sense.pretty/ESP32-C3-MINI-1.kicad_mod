@@ -20,24 +20,24 @@
     (tstamp acb413d0-4ad8-4a42-abc7-30a25a2bfe60)
   )
   (fp_line (start -6.8 7.7) (end -6.8 8.5)
-    (stroke (width 0.12) (type solid)) (layer "F.SilkS") (tstamp 341059b3-16ac-4fe8-bbe2-921988ba1654))
+    (stroke (width 0.15) (type solid)) (layer "F.SilkS") (tstamp 341059b3-16ac-4fe8-bbe2-921988ba1654))
   (fp_line (start -6.8 8.5) (end -6 8.5)
-    (stroke (width 0.12) (type solid)) (layer "F.SilkS") (tstamp ead511cf-663a-4357-938d-081298c43105))
+    (stroke (width 0.15) (type solid)) (layer "F.SilkS") (tstamp ead511cf-663a-4357-938d-081298c43105))
   
   
   (fp_line (start -6.6 8.3) (end -6.6 -2.65)
-    (stroke (width 0.12) (type solid)) (layer "F.SilkS") (tstamp ac3e7469-dad1-4aeb-afc7-66de12c1386f))
+    (stroke (width 0.15) (type solid)) (layer "F.SilkS") (tstamp ac3e7469-dad1-4aeb-afc7-66de12c1386f))
   
   
   (fp_line (start 6.6 -2.65) (end 6.6 8.3)
-    (stroke (width 0.12) (type solid)) (layer "F.SilkS") (tstamp c8dca1a6-f09a-4305-804d-2295b5448f55))
+    (stroke (width 0.15) (type solid)) (layer "F.SilkS") (tstamp c8dca1a6-f09a-4305-804d-2295b5448f55))
   (fp_line (start 6.6 8.3) (end -6.6 8.3)
-    (stroke (width 0.12) (type solid)) (layer "F.SilkS") (tstamp fa75329b-3cd9-4e19-b5e0-98e35d8ab95d))
+    (stroke (width 0.15) (type solid)) (layer "F.SilkS") (tstamp fa75329b-3cd9-4e19-b5e0-98e35d8ab95d))
   
   (fp_line (start 6.8 7.7) (end 6.8 8.5)
-    (stroke (width 0.12) (type solid)) (layer "F.SilkS") (tstamp 34577da5-8540-4885-bbc3-ada672c1ed01))
+    (stroke (width 0.15) (type solid)) (layer "F.SilkS") (tstamp 34577da5-8540-4885-bbc3-ada672c1ed01))
   (fp_line (start 6.8 8.5) (end 6 8.5)
-    (stroke (width 0.12) (type solid)) (layer "F.SilkS") (tstamp e08202b4-b54c-47dc-abd9-41790b010f3d))
+    (stroke (width 0.15) (type solid)) (layer "F.SilkS") (tstamp e08202b4-b54c-47dc-abd9-41790b010f3d))
   (fp_line (start -6.8 -8.5) (end 6.8 -8.5)
     (stroke (width 0.05) (type solid)) (layer "F.CrtYd") (tstamp 4dec140a-3f2f-4b17-b6f0-89a0fc1cf30b))
   (fp_line (start -6.8 8.5) (end -6.8 -8.5)
