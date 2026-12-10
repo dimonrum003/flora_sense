@@ -1,5 +1,57 @@
 (version 1)
-# The supplied HRO land pattern has a 0.200 mm gap at its locating holes.
-(rule "HRO USB-C internal NPTH to land"
-    (condition "A.memberOfFootprint('J1') && B.memberOfFootprint('J1')")
-    (constraint hole_clearance (min 0.20mm)))
+# Rezonit Standard, 35 um base foil. Source: ../reports/Rezonit_от17_06.RUL
+# https://www.rezonit.ru/pcb/mnogosloynye-platy-tipovye-sborki/serial/
+(rule "Standard - plated component holes"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+  (constraint annular_width (min 0.20mm))
+  (constraint hole_size (min 0.60mm) (max 5.90mm)))
+(rule "Standard - NPTH"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical'")
+  (constraint hole_size (min 0.50mm)))
+(rule "Standard - through vias"
+  (condition "A.Type == 'Via'")
+  (constraint hole_size (min 0.30mm) (max 0.50mm))
+  (constraint annular_width (min 0.15mm)))
+(rule "5V actuator paths"
+  (condition "A.NetClass == '5V actuator power'")
+  (constraint track_width (min 0.80mm) (opt 0.80mm)))
+(rule "5V component feeds"
+  (condition "A.NetName == '+5V'")
+  (constraint track_width (min 0.50mm) (opt 0.80mm)))
+(rule "VBUS connector escape"
+  (condition "A.NetName == 'Net-(F1-Pad1)' && A.Layer == 'F.Cu' && A.intersectsCourtyard('J1')")
+  (constraint track_width (min 0.26mm) (opt 0.70mm)))
+(rule "3V3 distribution"
+  (condition "A.NetName == '+3V3'")
+  (constraint track_width (min 0.40mm) (opt 0.40mm)))
+(rule "3V3 fine-pitch escape"
+  (condition "A.NetName == '+3V3' && (A.intersectsCourtyard('U3') || A.intersectsCourtyard('C15'))")
+  (constraint track_width (min 0.20mm) (opt 0.40mm)))
+(rule "I2C and UART signals"
+  (condition "A.NetClass == 'I2C and UART'")
+  (constraint track_width (min 0.20mm) (opt 0.22mm)))
+(rule "Analog sensor"
+  (condition "A.NetClass == 'Analog sense'")
+  (constraint track_width (min 0.20mm) (opt 0.22mm))
+  (constraint via_count (max 0)))
+(rule "USB data pairs"
+  (condition "A.NetClass == 'USB data'")
+  (constraint track_width (min 0.20mm) (opt 0.23mm) (max 0.381mm))
+  (constraint diff_pair_gap (min 0.20mm) (opt 0.22mm) (max 0.254mm))
+  (constraint diff_pair_uncoupled (max 12.70mm))
+  (constraint via_count (max 2)))
+
+# Only the two footprint breakout areas allow wider spacing. The coupled trunk keeps the 1 oz gap limit.
+(rule "USB package fanout"
+  (condition "A.NetClass == 'USB data' && (A.enclosedByArea('USB resistor fanout') || A.enclosedByArea('USB connector fanout') || B.enclosedByArea('USB resistor fanout') || B.enclosedByArea('USB connector fanout'))")
+  (constraint diff_pair_gap (min 0.20mm) (opt 0.22mm) (max 2mm)))
+(rule "USB pair length matching"
+  (condition "A.NetClass == 'USB data'")
+  (constraint skew (max 0.10mm) (within_diff_pairs)))
+
+(rule "5V bottom power bus"
+  (condition "A.NetName == '+5V' && A.Layer == 'B.Cu'")
+  (constraint track_width (min 0.80mm) (opt 1.00mm)))
+(rule "USB controller escape"
+  (condition "A.NetName == '/Controller/USB_DP' || A.NetName == '/Controller/USB_DN'")
+  (constraint via_count (max 0)))
