@@ -8145,7 +8145,7 @@
 		)
 		(uuid "fa26e372-1e9a-4394-a489-41b4d856918f")
 	)
-	(label "LOCAL_Net__D1_K_"
+	(label "USB_CONN_DN"
 		(at 312.42 81.28 0)
 		(effects
 			(font
@@ -8154,7 +8154,7 @@
 		)
 		(uuid "b1c035a7-a89f-4292-9a90-ec83985e5c97")
 	)
-	(label "LOCAL_Net__D2_K_"
+	(label "USB_CONN_DP"
 		(at 312.42 76.2 0)
 		(effects
 			(font
