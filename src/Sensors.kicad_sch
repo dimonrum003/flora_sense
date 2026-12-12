@@ -6269,10 +6269,34 @@
 		(uuid "02c18066-fda6-4af8-8bff-8980af69496e")
 	)
 	(junction
+		(at 317.5 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0b83f5ad-53b8-47d7-86b1-650554585992")
+	)
+	(junction
 		(at 402.59 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "279f1472-e086-40e3-b17e-0afdb7f6eb45")
+	)
+	(junction
+		(at 435.61 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3b2de0de-4ce8-4504-9a9e-522bb76e5057")
+	)
+	(junction
+		(at 431.8 156.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4a16cf0f-3bb5-4588-955f-2c667b92eb09")
+	)
+	(junction
+		(at 424.18 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4df3ecc7-f2c5-4143-8281-91854cf1e34d")
 	)
 	(junction
 		(at 407.67 156.21)
@@ -6293,6 +6317,12 @@
 		(uuid "6a42a57b-6074-4d3a-ae38-000f7fc31a6a")
 	)
 	(junction
+		(at 420.37 163.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "85f19e5f-5ebe-469f-97b4-8a7478e0d408")
+	)
+	(junction
 		(at 410.21 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6309,6 +6339,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8beb5f7f-f12d-4b74-b291-21fbcce126ec")
+	)
+	(junction
+		(at 317.5 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aa53ab06-f7ee-47cf-ac60-933e39c3aec9")
 	)
 	(junction
 		(at 401.32 163.83)
@@ -6345,6 +6381,16 @@
 			(type default)
 		)
 		(uuid "033f16e6-c1a3-4362-9735-d90d16c99542")
+	)
+	(wire
+		(pts
+			(xy 317.5 115.57) (xy 353.06 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0444ed4d-3f26-4530-9f12-86d3381d4d4b")
 	)
 	(wire
 		(pts
@@ -6408,7 +6454,7 @@
 	)
 	(wire
 		(pts
-			(xy 314.96 111.76) (xy 353.06 111.76)
+			(xy 299.72 111.76) (xy 317.5 111.76)
 		)
 		(stroke
 			(width 0)
@@ -6438,7 +6484,17 @@
 	)
 	(wire
 		(pts
-			(xy 424.18 66.04) (xy 438.15 66.04)
+			(xy 317.5 100.33) (xy 322.58 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33712caa-d0e8-429a-b1fb-140ab1d3040b")
+	)
+	(wire
+		(pts
+			(xy 424.18 66.04) (xy 435.61 66.04)
 		)
 		(stroke
 			(width 0)
@@ -6448,7 +6504,7 @@
 	)
 	(wire
 		(pts
-			(xy 420.37 156.21) (xy 430.53 156.21)
+			(xy 420.37 156.21) (xy 450.85 156.21)
 		)
 		(stroke
 			(width 0)
@@ -6498,6 +6554,16 @@
 	)
 	(wire
 		(pts
+			(xy 435.61 66.04) (xy 459.74 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c8de94b-fdc1-4307-8667-295365eaf3cc")
+	)
+	(wire
+		(pts
 			(xy 350.52 67.31) (xy 353.06 67.31)
 		)
 		(stroke
@@ -6505,6 +6571,16 @@
 			(type default)
 		)
 		(uuid "735aa433-5613-44da-84c2-76ba0b34cb1a")
+	)
+	(wire
+		(pts
+			(xy 317.5 115.57) (xy 317.5 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c71a3fe-e48f-4459-b5d8-c653ea843ca8")
 	)
 	(wire
 		(pts
@@ -6525,6 +6601,16 @@
 			(type default)
 		)
 		(uuid "8ea58852-c4e7-4244-9201-22c7936926e4")
+	)
+	(wire
+		(pts
+			(xy 424.18 73.66) (xy 435.61 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "941dec95-bfa0-4a61-8b39-b841fc2ea8d5")
 	)
 	(wire
 		(pts
@@ -6558,6 +6644,16 @@
 	)
 	(wire
 		(pts
+			(xy 317.5 107.95) (xy 317.5 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0955a0a-45e2-4de0-816d-c071dc050f34")
+	)
+	(wire
+		(pts
 			(xy 401.32 163.83) (xy 407.67 163.83)
 		)
 		(stroke
@@ -6578,13 +6674,23 @@
 	)
 	(wire
 		(pts
-			(xy 314.96 115.57) (xy 353.06 115.57)
+			(xy 299.72 115.57) (xy 317.5 115.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d937f7e2-75c1-4bd0-98e0-d283d87325fb")
+	)
+	(wire
+		(pts
+			(xy 317.5 111.76) (xy 353.06 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db85f68f-a82c-4cae-a1a1-ae4e36a7f074")
 	)
 	(wire
 		(pts
@@ -6616,9 +6722,19 @@
 		)
 		(uuid "f43d8af8-4eec-4ecf-bd26-e84f4a1434ca")
 	)
+	(wire
+		(pts
+			(xy 420.37 163.83) (xy 431.8 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa6baf0a-ef83-4aeb-9525-be4db75a2802")
+	)
 	(hierarchical_label "SOIL_ADC"
 		(shape output)
-		(at 438.15 66.04 0)
+		(at 459.74 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6629,7 +6745,7 @@
 	)
 	(hierarchical_label "WATER_LEVEL"
 		(shape output)
-		(at 430.53 156.21 0)
+		(at 450.85 156.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6662,7 +6778,7 @@
 	)
 	(hierarchical_label "I2C_SCL"
 		(shape bidirectional)
-		(at 314.96 111.76 180)
+		(at 299.72 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6684,7 +6800,7 @@
 	)
 	(hierarchical_label "I2C_SDA"
 		(shape bidirectional)
-		(at 314.96 115.57 180)
+		(at 299.72 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7454,6 +7570,82 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 317.5 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "60ea1324-877c-42ba-8ec9-17c06e250366")
+		(property "Reference" "#PWR0950118"
+			(at 317.5 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 317.5 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 317.5 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 317.5 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "64eb19c4-36e8-4b4c-b987-0f8a9012bd3f")
+		)
+		(instances
+			(project "flora_sense"
+				(path "/770e74fd-b7d0-4c8e-9624-1eb15ea7f2b3/fc4948b0-1f33-43fd-a75b-3a57a9a45896"
+					(reference "#PWR0950118")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 410.21 69.85 0)
 		(unit 1)
@@ -7788,6 +7980,84 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D")
+		(at 317.5 104.14 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8e7392d4-8df2-4352-984f-5667c9746055")
+		(property "Reference" "D11"
+			(at 313.944 103.124 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0S1BA"
+			(at 309.118 105.41 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323"
+			(at 317.5 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 317.5 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e59c26aa-d8dc-4a41-a2a3-6043c9d79cc3")
+		)
+		(pin "2"
+			(uuid "15bfc3f4-60a4-4e41-b776-eec832c38385")
+		)
+		(instances
+			(project "flora_sense"
+				(path "/770e74fd-b7d0-4c8e-9624-1eb15ea7f2b3/fc4948b0-1f33-43fd-a75b-3a57a9a45896"
+					(reference "D11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 346.71 165.1 0)
 		(unit 1)
@@ -7864,6 +8134,240 @@
 			(project "FloraSense"
 				(path "/fc4948b0-1f33-43fd-a75b-3a57a9a45896"
 					(reference "#PWR950113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 431.8 160.02 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9b9e32e7-51f0-4acc-8a50-8496c15a37ba")
+		(property "Reference" "D10"
+			(at 435.61 158.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0S1BA"
+			(at 440.436 161.036 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323"
+			(at 431.8 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 431.8 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 431.8 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "55949005-04d8-4f6c-8f8c-953c9a25d489")
+		)
+		(pin "2"
+			(uuid "23ab4059-a09e-4d87-8ad3-c7e26c0b1d63")
+		)
+		(instances
+			(project "flora_sense"
+				(path "/770e74fd-b7d0-4c8e-9624-1eb15ea7f2b3/fc4948b0-1f33-43fd-a75b-3a57a9a45896"
+					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 317.5 121.92 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9dcd1c49-702f-4f9b-8168-dae7b7e4f8b6")
+		(property "Reference" "D12"
+			(at 314.198 120.396 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0S1BA"
+			(at 309.118 122.936 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323"
+			(at 317.5 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 317.5 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b45107ee-9ae9-4c71-b493-6301e0d1fe04")
+		)
+		(pin "2"
+			(uuid "2b462d46-33d5-4864-b6c6-75139605bc53")
+		)
+		(instances
+			(project "flora_sense"
+				(path "/770e74fd-b7d0-4c8e-9624-1eb15ea7f2b3/fc4948b0-1f33-43fd-a75b-3a57a9a45896"
+					(reference "D12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 435.61 69.85 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a3b2a15a-7cea-4993-95e8-00854a725ef1")
+		(property "Reference" "D9"
+			(at 439.42 68.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0S1BA"
+			(at 444.246 70.866 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323"
+			(at 435.61 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 435.61 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 435.61 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "897bf1ae-db30-49a8-aa3c-8be81c2ace19")
+		)
+		(pin "2"
+			(uuid "ee1fe7c8-758e-49c0-90d9-2d69bb6619a9")
+		)
+		(instances
+			(project "flora_sense"
+				(path "/770e74fd-b7d0-4c8e-9624-1eb15ea7f2b3/fc4948b0-1f33-43fd-a75b-3a57a9a45896"
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -8036,6 +8540,82 @@
 			(project "FloraSense"
 				(path "/fc4948b0-1f33-43fd-a75b-3a57a9a45896"
 					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 322.58 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b97ed7c4-b3d5-4c3c-99d0-68267cc4c2b1")
+		(property "Reference" "#PWR0950114"
+			(at 322.58 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 322.58 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 322.58 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 322.58 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 322.58 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "217d0dc6-8b3f-48b5-98dc-f1ef1e850e64")
+		)
+		(instances
+			(project "flora_sense"
+				(path "/770e74fd-b7d0-4c8e-9624-1eb15ea7f2b3/fc4948b0-1f33-43fd-a75b-3a57a9a45896"
+					(reference "#PWR0950114")
 					(unit 1)
 				)
 			)

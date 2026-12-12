@@ -17,4 +17,10 @@
  (pad "10" smd roundrect (at 0.2 -0.75) (size 0.2 0.5) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.10))
  (pad "9" smd roundrect (at 0.6 -0.75) (size 0.2 0.5) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.10))
  (fp_circle (center -1.1 -0.9) (end -1.0 -0.9) (stroke (width 0.15) (type default)) (fill none) (layer "F.SilkS"))
+
+	(model "${KIPRJMOD}/flora_sense.3dshapes/TUSB320_RWB0012A.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

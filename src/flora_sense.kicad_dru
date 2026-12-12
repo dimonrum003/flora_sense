@@ -1,5 +1,5 @@
 (version 1)
-# Rezonit Standard, 35 um base foil. Source: ../reports/Rezonit_от17_06.RUL
+# Rezonit Standard, 4L FR4 TG150, 35 um foil, 1.5 mm
 # https://www.rezonit.ru/pcb/mnogosloynye-platy-tipovye-sborki/serial/
 (rule "Standard - plated component holes"
   (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")

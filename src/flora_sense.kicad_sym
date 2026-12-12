@@ -1084,7 +1084,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
+		(property "Footprint" "flora_sense:C_Polarized_Radial_D5.0mm_P2.00mm"
 			(at 1.016 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)

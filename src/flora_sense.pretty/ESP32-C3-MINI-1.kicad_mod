@@ -154,4 +154,10 @@
       )
     )
   )
+
+	(model "${KIPRJMOD}/flora_sense.3dshapes/ESP32-C3-MINI-1.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

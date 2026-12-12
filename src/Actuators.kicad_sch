@@ -2306,7 +2306,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
+			(property "Footprint" "flora_sense:C_Polarized_Radial_D5.0mm_P2.00mm"
 				(at 1.016 -13.97 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6812,6 +6812,12 @@
 		(uuid "68254a30-9c7e-4b55-967c-3d5513d8454f")
 	)
 	(junction
+		(at 336.55 260.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6cd4f234-b7bb-4e0e-bca7-5927e9fe3dae")
+	)
+	(junction
 		(at 335.28 153.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6840,6 +6846,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c1149825-7d58-4ec0-b96c-703293a8f4aa")
+	)
+	(junction
+		(at 336.55 264.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e50e8dd5-edd6-4575-a0ea-955384bca8d4")
 	)
 	(no_connect
 		(at 351.79 267.97)
@@ -7127,6 +7139,16 @@
 	)
 	(wire
 		(pts
+			(xy 336.55 256.54) (xy 336.55 260.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "741dc59a-7f44-4a6e-af51-9dbc9c140b7e")
+	)
+	(wire
+		(pts
 			(xy 72.39 58.42) (xy 76.2 58.42)
 		)
 		(stroke
@@ -7177,7 +7199,7 @@
 	)
 	(wire
 		(pts
-			(xy 346.71 264.16) (xy 351.79 264.16)
+			(xy 316.23 264.16) (xy 351.79 264.16)
 		)
 		(stroke
 			(width 0)
@@ -7207,7 +7229,7 @@
 	)
 	(wire
 		(pts
-			(xy 346.71 260.35) (xy 351.79 260.35)
+			(xy 316.23 260.35) (xy 351.79 260.35)
 		)
 		(stroke
 			(width 0)
@@ -7317,6 +7339,16 @@
 	)
 	(wire
 		(pts
+			(xy 336.55 264.16) (xy 336.55 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1916198-c088-424c-9e29-c172debe520f")
+	)
+	(wire
+		(pts
 			(xy 283.21 66.04) (xy 294.64 66.04)
 		)
 		(stroke
@@ -7384,6 +7416,16 @@
 			(type default)
 		)
 		(uuid "ca0d79f6-979f-4aa3-8be7-90abf5e84974")
+	)
+	(wire
+		(pts
+			(xy 336.55 248.92) (xy 341.63 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf13ce60-e74f-4c50-a737-024f4d1fcb59")
 	)
 	(wire
 		(pts
@@ -7464,7 +7506,7 @@
 	)
 	(hierarchical_label "MCU_RX_MIST_TX"
 		(shape output)
-		(at 346.71 260.35 180)
+		(at 316.23 260.35 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7475,7 +7517,7 @@
 	)
 	(hierarchical_label "MCU_TX_MIST_RX"
 		(shape input)
-		(at 346.71 264.16 180)
+		(at 316.23 264.16 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7875,6 +7917,84 @@
 			(project "FloraSense"
 				(path "/adb3264b-f992-4597-a611-d7bc662972b3"
 					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 336.55 270.51 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2fa0d5b8-a856-4bff-8e1c-633114902db5")
+		(property "Reference" "D14"
+			(at 333.248 268.986 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0S1BA"
+			(at 328.168 271.526 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323"
+			(at 336.55 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 336.55 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 336.55 270.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "187b4290-1522-4a4f-a99f-dcd066599a98")
+		)
+		(pin "2"
+			(uuid "8718dad6-0ea4-44f7-8b2a-8a43c1285ff4")
+		)
+		(instances
+			(project "flora_sense"
+				(path "/770e74fd-b7d0-4c8e-9624-1eb15ea7f2b3/2250a44e-e1b0-4896-b7ec-2a64462fc322"
+					(reference "D14")
 					(unit 1)
 				)
 			)
@@ -8301,6 +8421,82 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 341.63 248.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "40b5769b-a9ab-4e96-99f9-507eabfa3090")
+		(property "Reference" "#PWR0950120"
+			(at 341.63 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 341.63 252.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 341.63 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 341.63 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 341.63 248.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "20af0f51-9a3c-410c-ac1f-b9004cdcb6d0")
+		)
+		(instances
+			(project "flora_sense"
+				(path "/770e74fd-b7d0-4c8e-9624-1eb15ea7f2b3/2250a44e-e1b0-4896-b7ec-2a64462fc322"
+					(reference "#PWR0950120")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "flora_sense:BM52D5021_PWR")
 		(at 358.14 196.85 0)
 		(unit 1)
@@ -8417,7 +8613,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
+		(property "Footprint" "flora_sense:C_Polarized_Radial_D5.0mm_P2.00mm"
 			(at 335.5848 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -10214,6 +10410,84 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D")
+		(at 336.55 252.73 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e6d1ad60-228a-4379-927f-bb0875e42e19")
+		(property "Reference" "D13"
+			(at 332.994 251.714 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0S1BA"
+			(at 328.168 254 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323"
+			(at 336.55 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 336.55 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 336.55 252.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8d597cf0-a2a2-4713-b619-e67316786e1a")
+		)
+		(pin "2"
+			(uuid "418b5569-eee5-4615-b435-75e85aaa91cc")
+		)
+		(instances
+			(project "flora_sense"
+				(path "/770e74fd-b7d0-4c8e-9624-1eb15ea7f2b3/2250a44e-e1b0-4896-b7ec-2a64462fc322"
+					(reference "D13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "flora_sense:AO3400A")
 		(at 293.37 213.36 0)
 		(unit 1)
@@ -10295,6 +10569,82 @@
 			(project "FloraSense"
 				(path "/adb3264b-f992-4597-a611-d7bc662972b3"
 					(reference "Q4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 336.55 274.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ff12058b-a0bf-4bb3-b3e4-71a9512a5bee")
+		(property "Reference" "#PWR0950119"
+			(at 336.55 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 336.55 278.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 336.55 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 336.55 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 336.55 274.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6f8b78c1-c471-4ee3-bf10-c99b839d16a2")
+		)
+		(instances
+			(project "flora_sense"
+				(path "/770e74fd-b7d0-4c8e-9624-1eb15ea7f2b3/2250a44e-e1b0-4896-b7ec-2a64462fc322"
+					(reference "#PWR0950119")
 					(unit 1)
 				)
 			)
