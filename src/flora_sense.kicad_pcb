@@ -27994,6 +27994,7 @@
 				(size 2.1 2.1)
 				(thickness 0.33)
 			)
+			(justify mirror)
 		)
 	)
 	(segment
