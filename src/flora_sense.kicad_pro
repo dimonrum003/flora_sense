@@ -707,7 +707,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "flora_sense_fab/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
